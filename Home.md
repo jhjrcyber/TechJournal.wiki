@@ -1,4 +1,4 @@
-* Joe's Tech Journal
+# Joe's Tech Journal
 ***
-** Courses
- [[SEC-355: Eth Hack & Pen Test]]
+## Courses
+* [[SEC-355: Eth Hack & Pen Test]]
