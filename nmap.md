@@ -25,5 +25,5 @@ Timing and Performance:
 * -oS: Displays results in $Cr!pT |<!dd!3
 ***
 Example Commands:  
-nmap -T4 -A 192.168.4.240/28
+nmap -T4 -A 192.168.4.240/28  
 nmap -p 80 -iL "C:\\User\\admin\\Desktop\\targets.txt"
