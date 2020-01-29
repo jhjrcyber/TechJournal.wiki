@@ -11,5 +11,5 @@ Other Flags:
 * -n: limit on the files to download
 ***
 Example Commands  
-metagoofil -d controlechinc.com -t pdf,doc,ppt -l 200 -n 5 -o /root/Desktop/metagoofil
+metagoofil -d controlechinc.com -t pdf,doc,ppt -l 200 -n 5 -o /root/Desktop/metagoofil  
 metagoofil.py -d konami.com -t pdf,doc,pdf -l 200 -n 15 /root/Desktop/metagoofil/ -f /root/Desktop/metagoofil/result.html
