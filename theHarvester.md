@@ -2,7 +2,7 @@ The purpose of this tool is to gathers emails, subdomains, hosts, employee names
 Designed to help Pen-Testers in early stages
 ***
 Syntax:
-theHarvester -d [domain name] -l [limit the number of results] -b [data source bing, google, linkedin, twitter]
+theHarvester -d [domain name] -l [limit the number of results] -b [data source bing, google, linkedin, twitter]  
 _Note_: Kali 2019 onward will not run without proper case "theHarvester"
 Other Flags:
 * -s: Start at result number X (Default is 0)
@@ -15,6 +15,6 @@ Other Flags:
 * -p: Port scan and check for takeovers
 * -h: Use SHODAN database
 ***
-Example Commands
-`theharvester -d konami.com -l 500 -b google
-`theHarvester -d microsoft.com -b linkedin
+Example Commands  
+theharvester -d konami.com -l 500 -b google  
+theHarvester -d microsoft.com -b linkedin
