@@ -16,5 +16,5 @@ Other Flags:
 * -h: Use SHODAN database
 ***
 Example Commands
-theharvester -d konami.com -l 500 -b google
-theHarvester -d microsoft.com -b linkedin
+`theharvester -d konami.com -l 500 -b google
+`theHarvester -d microsoft.com -b linkedin
