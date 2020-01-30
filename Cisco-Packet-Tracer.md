@@ -1,3 +1,9 @@
+### Elevate to Privileged EXEC:  
+enable  
+
+### Global Configuration:  
+config t OR configure
+
 ### Configure multiple ports at a time:  
 interface range FastEthernet 0/#-#  
 switchport access vlan #  
