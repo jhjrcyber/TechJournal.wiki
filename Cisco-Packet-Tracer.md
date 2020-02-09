@@ -1,16 +1,16 @@
 ### Elevate to Privileged EXEC:  
-enable  
+_Switch_> enable  
 
 ### Global Configuration:  
-config t OR configure
+_Switch#_ config t OR configure
 
 ### Configure multiple ports at a time:  
-interface range FastEthernet 0/#-#  
-switchport access vlan #  
+_Switch(config)#_ interface range FastEthernet 0/#-#  
+_Switch(config-if-range)#_ switchport access vlan #  
   
 ### Turns on routing on multiple switches:  
-interface vlan #  
-ip address [ip address] [subnet mask] 
+_Switch(config)#_ interface vlan #  
+_Switch(config-if)#_ ip address [ip address] [subnet mask] 
 
 ### No Shutdown:  
 configure   
