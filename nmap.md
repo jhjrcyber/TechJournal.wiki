@@ -24,7 +24,7 @@ Timing and Performance:
 * -T<0-5>: How fast you want to go
 * -oS: Displays results in $Cr!pT |<!dd!3  
 
-[[NSE]]
+[[Scripts]]
 ***
 Example Commands:  
 nmap -T4 -A 192.168.4.240/28  
