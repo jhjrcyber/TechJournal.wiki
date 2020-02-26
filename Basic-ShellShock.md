@@ -12,7 +12,7 @@ env |more
 export testvar
 export -f variable (-f is the function flag)
 - - - - - - - - -
-*Bash is sensitive to spaces*
+*Bash is sensitive to spaces*  
 function_name() { <commands>
 <commands>;}
 OR
