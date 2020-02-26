@@ -1,4 +1,5 @@
-Shell Shock: commands are concatenated to the end of function definitions stored in the values of environment variables.
+Shell Shock: commands are concatenated to the end of function definitions stored in the values of environment variables.  
+**Syntax is important**
 
 - - - - - - - -
 $testvar="test"
