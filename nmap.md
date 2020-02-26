@@ -7,6 +7,7 @@ Host Discovery Options:
 * -sN: Disable port scanning
 * -n: NEVER do DNS resolution
 * -O: OS detection 
+* -A: OS and Services
  
 Port Specification:  
 * -p # OR -p #-##: port scane or scan a range  
