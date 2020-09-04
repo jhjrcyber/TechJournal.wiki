@@ -1,6 +1,7 @@
 # Joe's Tech Journal
 ***
 ## Courses
+* [[Advanced Topics in Systems Administration and IT Infrastructure]]
 * [[Eth Hack and Pen Test]]
 * [[Network Design]]
 * [[Sysadmin and Net Services]]
