@@ -2,6 +2,7 @@
 ***
 ## Courses
 * [[Advanced Topics in Systems Administration and IT Infrastructure]]
+* [[Netforensics & Threat Hunting]]
 * [[Eth Hack and Pen Test]]
 * [[Network Design]]
 * [[Sysadmin and Net Services]]
