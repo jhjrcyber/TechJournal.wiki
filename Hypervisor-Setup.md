@@ -19,5 +19,7 @@
   * Networking  
     1. Create your virtual switches (can have multiple port groups)
     2. Create corresponding port groups and connect them to appropriate switches
+    3. Create Virtual Machines Example Configuration Below
+      *insert Images later*
 
 ## Xubuntu-wan, vyos Configuration
