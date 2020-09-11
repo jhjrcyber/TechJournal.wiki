@@ -1,0 +1,6 @@
+# SEC 440 - Course Load  
+  
+  
+   
+## Week 1 & 2  
+* [[Project 1 - Network Redundancy]]
