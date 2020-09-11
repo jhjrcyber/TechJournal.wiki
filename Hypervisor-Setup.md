@@ -21,5 +21,20 @@
     2. Create corresponding port groups and connect them to appropriate switches
     3. Create Virtual Machines Example Configuration Below
       *insert Images later*
-
+      * Be aware of how much Memory and Ram you are allocating to each box, you will quickly run out of resources if you do not heed this.  
+      * Also note to use Thin provisioned in the options as this will only use what the box is until it needs more and hits it's max
+  *Setting Up Example: Firewall (vyos)
+    *Default user/pass: vyos
+    * install image
+    * Select Yes
+    * Configure to personal prefrence
+  * Preparing Example to be cloned (all commands below are for vyos)  
+    $ configure  
+    $ delete interfaces ethernet eth#-# hw-id  
+    $ commit  
+    $ save  
+    $ set interfaces ethernet eth0 address dhcp  
+    $ commit + save
+    $ show interfaces (to check you have properly configured)
+    * Power off, the machine is now ready to be cloned (the user + password will be copied for each as well)
 ## Xubuntu-wan, vyos Configuration
