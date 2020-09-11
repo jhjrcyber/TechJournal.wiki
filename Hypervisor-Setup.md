@@ -37,4 +37,15 @@
     $ commit + save
     $ show interfaces (to check you have properly configured)
     * Power off, the machine is now ready to be cloned (the user + password will be copied for each as well)
-## Xubuntu-wan, vyos Configuration
+## Xubuntu-wan, vyos Configuration  
+  * Generalization (Getting Ready For Clone) Xubuntu  
+    *Side Note: Make sure your System is up to Date  
+    * Install Git:$ sudo apt-get install git -y
+    * Pull a Generalization script from Git hub: $ git clone https://github.com/gmcyber/480share (do not pull as root)
+    * Elavate to Root and CD into new directory from the users files (480share)
+    * Bash or chmod it (I will chmod it): $ chmod +x ubuntu-sealer.sh
+    * Execute: $ bash ubuntu-sealer.sh OR $ ./ubuntu-sealer.sh
+    * CD out 1 Directory and Remove the 480 Share: $ cd .. 
+    * rm -rf 480share/
+    * Shut it down: $ shutdown -h now
+    * Edit the settings so it's back on host device and take a snapshot
