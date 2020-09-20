@@ -52,4 +52,7 @@
     $ show interfaces (to check you have properly configured)
     * Power off, the machine is now ready to be cloned (the user + password will be copied for each as well)  
   **Example Configuration**  
-[Vyos Config](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/Milestone1/vyoses.config)
+[Vyos Config](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/Milestone1/vyoses.config)  
+  
+## Reflection  
+There was a lot to do in the configuration of this Milestone, though the experience was worth it as creation our own version of what we normally use for Champlain classes gave me an insight to some of the setup our classes take to create and control.  It took me a little longer to properly mount my virtual CDROM as it wants you to save than mount but I am more accustomed to mounting checking to see that it has been mounted before saving. After that initial hicccup following the videos and previous experience made installing and creating the virtual networks easy. 
