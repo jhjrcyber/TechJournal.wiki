@@ -23,6 +23,20 @@
       *insert Images later*
       * Be aware of how much Memory and Ram you are allocating to each box, you will quickly run out of resources if you do not heed this.  
       * Also note to use Thin provisioned in the options as this will only use what the box is until it needs more and hits it's max
+
+## Xubuntu-wan, vyos Configuration  
+  * Generalization (Getting Ready For Clone) Xubuntu  
+    *Side Note: Make sure your System is up to Date  
+    * Install Git:$ sudo apt-get install git -y
+    * Pull a Generalization script from Git hub: $ git clone https://github.com/gmcyber/480share (do not pull as root)
+    * Elavate to Root and CD into new directory from the users files (480share)
+    * Bash or chmod it (I will chmod it): $ chmod +x ubuntu-sealer.sh
+    * Execute: $ bash ubuntu-sealer.sh OR $ ./ubuntu-sealer.sh
+    * CD out 1 Directory and Remove the 480 Share: $ cd .. 
+    * rm -rf 480share/
+    * Shut it down: $ shutdown -h now
+    * Edit the settings so it's back on host device and take a snapshot  
+  
   *Setting Up Example: Firewall (vyos)
     *Default user/pass: vyos
     * install image
@@ -36,16 +50,6 @@
     $ set interfaces ethernet eth0 address dhcp  
     $ commit + save
     $ show interfaces (to check you have properly configured)
-    * Power off, the machine is now ready to be cloned (the user + password will be copied for each as well)
-## Xubuntu-wan, vyos Configuration  
-  * Generalization (Getting Ready For Clone) Xubuntu  
-    *Side Note: Make sure your System is up to Date  
-    * Install Git:$ sudo apt-get install git -y
-    * Pull a Generalization script from Git hub: $ git clone https://github.com/gmcyber/480share (do not pull as root)
-    * Elavate to Root and CD into new directory from the users files (480share)
-    * Bash or chmod it (I will chmod it): $ chmod +x ubuntu-sealer.sh
-    * Execute: $ bash ubuntu-sealer.sh OR $ ./ubuntu-sealer.sh
-    * CD out 1 Directory and Remove the 480 Share: $ cd .. 
-    * rm -rf 480share/
-    * Shut it down: $ shutdown -h now
-    * Edit the settings so it's back on host device and take a snapshot
+    * Power off, the machine is now ready to be cloned (the user + password will be copied for each as well)  
+  **Example Configuration**  
+[Vyos Config](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/Milestone1/vyoses.config)
