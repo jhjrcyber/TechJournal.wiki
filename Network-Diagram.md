@@ -1,0 +1,1 @@
+![NetDiagram](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/480-Fall20Network.png)
