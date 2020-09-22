@@ -2,4 +2,5 @@
   ### N/A  
 ---  
 ## Week 3  
-  [[Assignment 3.1]]
+  [[Network Diagram]]  
+  [[System Inventory]]
