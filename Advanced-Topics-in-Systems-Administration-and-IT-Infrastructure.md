@@ -4,4 +4,8 @@
 ---  
 
 [[SEC 480 - Weekly Reflections]]  
-  * For My Weekly Reflections
+  * For My Weekly Reflections  
+  
+---  
+[[Network Diagram]]  
+[[System Inventory]]
