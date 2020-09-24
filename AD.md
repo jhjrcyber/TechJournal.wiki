@@ -11,8 +11,8 @@ Open up CMD and bring up `sconfig`, now there are a few things that have to be d
 3. Update All until there are no more pending ones. _Note:_ This might take a few restarts  
   
 Now open powershell to make a last few configs  
-**Windows Capability**
-  INSERT IMAGE  
+**Windows Capability**  
+  ![Config](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/PowerShell%20config.PNG)  
 Download/Start/Startup:  
 `Add-WindowsCapability -Online -Name OpenSSH.Server~~~0.0.1.0`  
 `Start-Service sshd`  
