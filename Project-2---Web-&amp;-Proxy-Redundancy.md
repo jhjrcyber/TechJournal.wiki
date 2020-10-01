@@ -52,7 +52,7 @@ _Configure_
 _Note:_ You add these lines at the bottom of this document  
 > frontend web-redundancy {  
  &nbsp; bind *:80 (Will use Ha1 server's IP and port 80)  
- &nbsp; mode http  (Using HTTP)
+ &nbsp; mode http  (Using HTTP)  
  &nbsp; default_backend web_servers (Defining server group called "web_servers")  
 >  
 
