@@ -29,6 +29,37 @@ Now that the system is generalized it is time to add it one the system so set th
  
 ## Powershell, PowerCLI and vCenter Connection 
   
+On the Xubuntu-wan it is time to download Powershell and Visual Studioes so we can actually use the screenshots from our vsphere to create clones later in this Milestone.  
+  
+**Download Powershell**  
+> sudo snap install powershell --classic  
+sudo snap install code --classic  
+code --install-extension ms-vscode.Powershell  
+>  
+You can test this download by using tphe command `pwsh` or `Powershell` which should launch you into a powershell interface within your xubuntu terminal. Assuming that it was successfully downloaded it is time to use it to download PowerCLI  
+  
+**Download PowerCLI w/Powershell**  
+> PS> Install-Module VMWare.PowerCLI -scope CurrentUser  
+Press A to accept All  
+> PS> Install-Module VMWare.PowerCLI -ListAvailable (This is to Check)  
+Open Visual Studios _Note:_ If it is slow it is okay to increase the RAM of the machine a little to accommodate for it.   
+  
+**Testing Connection from Powershell to Vcenter**  
+> Some house keeping steps first  
+PS> Set-PowerCLIConfguration -InvalidCertificateAction Ignore  
+Press A to accept All  
+PS> Set-PowerCLIConfiguration -ParticipateInCeip $false -Scope User  
+  
+Now we can connect it to Vcenter:  
+`PS> Connect-VIServer -Server vcenter.joseph.local`   
+Log in to confirm your server Credentials   
+User: administrator@vshepere.local  
+Password: *********  
+_Note:_ Use your information instead of mine   
+  
+You can test this by using the `GET-VM` Command  
+![Deliverable 2](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/Deliverable%202.PNG?raw=true)  
+  
 ## Creating BASE-VMS with PowerCLI  
   
 ## Installing Fog  
