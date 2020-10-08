@@ -6,7 +6,7 @@ This was super straight forward milestone, however there where a lot of moving p
 * [Powershell, PowerCLI and vCenter Connection](https://github.com/jhjrcyber/TechJournal/wiki/Fog,-Image-Capture-and-Deploy#baseline-centos-and-first-boot)  
 * [Creating BASE-VMS with PowerCLI](https://github.com/jhjrcyber/TechJournal/wiki/Fog,-Image-Capture-and-Deploy#creating-base-vms-with-powercli)  
 * [Installing Fog](https://github.com/jhjrcyber/TechJournal/wiki/Fog,-Image-Capture-and-Deploy#installing-fog)  
-* Capture and Deploy  
+* [Capture and Deploy](https://github.com/jhjrcyber/TechJournal/wiki/Fog,-Image-Capture-and-Deploy#capture-and-deploy)  
   
 ## Baseline Centos and First Boot  
   
