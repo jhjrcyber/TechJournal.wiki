@@ -3,4 +3,7 @@
   
 ## Week 3
   * [[AD]]
-  * [[vCenter]]
+  * [[vCenter]]  
+  
+## Week 4
+  * [[Fog, Image Capture and Deploy]]  
