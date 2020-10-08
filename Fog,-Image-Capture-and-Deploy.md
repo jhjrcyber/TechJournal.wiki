@@ -10,6 +10,23 @@ This was super straight forward milestone, however there where a lot of moving p
   
 ## Baseline Centos and First Boot  
   
+**Configuration**  
+Once again I had to download an isos for Centos7 but while setting it up there are a few notes to keep in mind:  
+* Set it to an Infrastructure Server  
+* Install the OS on the Smaller of the two disk as there are 2 hard drives (remember Thin Provisions)  
+* Next Turn the Ethernet On  
+  
+After these steps you will have to create a User and a Root Password. My user was `deployer` and `joe` each with a different password and I assigned root a common password shared amoungst the cybersecurity systems. Once that was done it was just waiting for it to install.  
+  
+**Generalization**  
+This has to be one of the easier ones to generalize as it utilizes 3 commands:  
+1. `yum update` (Updates the packages)  
+2. `yum clean all` (Clears the yum cache)  
+3. `sys-unconfig` (System turns off immediately and your centos is generalized)  
+  
+Now that the system is generalized it is time to add it one the system so set the host device to `Client device` and take a snapshot. You know it is ready when the DHCP server give and IP address in the .10X range from the previous lab (example below).  
+![Deliverable 1](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/Deliverable%201.PNG?raw=true) 
+ 
 ## Powershell, PowerCLI and vCenter Connection 
   
 ## Creating BASE-VMS with PowerCLI  
