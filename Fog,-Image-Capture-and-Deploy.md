@@ -62,6 +62,17 @@ You can test this by using the `GET-VM` Command
   
 ## Creating BASE-VMS with PowerCLI  
   
+This part is actually really easy and can be automated by a code with user interaction however for the sake of documention the following lines of code is how you would do it manually. _Note:_ You have to change but the $basevm and $snapshot variables for each VM you wish to make a snapshot of. All of this is done in Powershell on the xubuntu-wan 
+> $basevm = Get-VM -Name "CentOS7-2003"  
+$snapshot = Get-Snapshot -VM $basevm -Name "Base"  
+$vmhost = Get-VMHost -Name superXX.cyber.local (_Note:_ If you configured vcenter with the ip address use that instead of the superXX.cyber.local)  
+$dstore = Get-DataStore -Name datastore2-super11  
+$folder = Get-Folder -Name "BASE-VMS"  
+$newvm = New-VM -Name "CentOS.7.base.f20.linked" -VM $basevm -LinkedClone -RefrenceSnapshot $snapshot -VMHost $VMHost -DataStore $dstore -Location $folder  
+  
+You should now see CentOS.7.base.f20.linked in the BASE-VMS folder on vSphere. The reason why the linked is apart of the name is because it is still attached to the orginial virtual machines. So to matigate this we are going to Clone it and call it CentOS.7.base.f20 and bring it into our vcenter on the 480 resource, our datastorage2 (You want to format it thin but Same format as source should work if you have thin provisioned it earlier). And thats it, take a snapshot of the new virtual machine and you now have a baseline that can be used for future cloning. At the end of this mileston all but the vCenter machine should have been copied, example output of what you should see after doing them all below  
+![Deliverable 3](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/Deliverable%203.PNG?raw=true)  
+  
 ## Installing Fog  
   
 ## Capture and Deploy 
