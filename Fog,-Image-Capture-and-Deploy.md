@@ -75,5 +75,42 @@ You should now see CentOS.7.base.f20.linked in the BASE-VMS folder on vSphere. T
   
 ## Installing Fog  
   
+This is the "meat" of this mile stone and hence there is a lot that has to be done. Going back to the CentOS we created earlier there has to be a little configuration with `nmtui` to add it to the dns and give it a different IP address but after that networking is finished it is time to play around with the disks.  
+  
+**Managing Drives**  
+> fdisj /dev/sdb  
+Create a New Partition: n
+Select: p  
+Hit Enter until you see Command again  
+Command: w  
+_Note:_ If you use `fdisk -l` you should see your new Partition called /dev/sdb1  
+  
+**Formate sdb1**  
+> mkfs.ext4 /dev/sdb1  
+vi /etc/fstab  
+add `/dev/sdb1 (tab) /images (tab) ext4 (tab) defaults (tab) 0 0` to the bottom  
+_Note:_ Be careful in this file your machine might not boot anymore if you mess up  
+mkdir /images
+sudo mount -a  
+  
+**Install Fog**  
+Do the following as root:  
+> mkdir foginstall  
+cd foginstall/  
+git clone https://github.com/fogproject/fogproject.git  (_Note:_ if git is not installed; install it now)  
+cd /fogproject/bin/  
+sudo ./installfog.sh  
+  
+During this configuration its up to you how you configure it but this is how I did it:  
+![fogconf](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/fog%20config.PNG?raw=true)  
+  
+However, dont be too ready to push that Enter Button to continue there are a few steps that have to be taken first.  
+* Add: ftp, https, mountd, mysql, nfs, proxy-dhcp, rpc-bind, and tftp to your firewall services.  
+* `chown -R root:fogproject /images  
+  
+Now you can install and once you get to install/update you can go to: https://yourfogip/fog/management to press the button and return to the terminal to contiune the installation of fog. (_Note:_ you should be able to go to https://fog/fog/management because of your domain controller). After all is said and done you should be able to log on. (Default User: `fog`, Password: `password`). Go to Users, List All Users, Change Password to give yourself a nice secure password.  Finally click on your dashboard and you should get a similar result:  
+![Deliverable 4](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/Deliverable%204.PNG?raw=true)   
+   
+
 ## Capture and Deploy 
   
