@@ -1,41 +1,28 @@
-Link to Result: https://youtu.be/rItAu3e-rdY
-Link to Cloner: 
+Link to Result: https://youtu.be/rItAu3e-rdY  
+Link to [Cloner](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/coder1.ps1) 
 ---
-## **Overview**
-This was super interesting and albit a bit difficult, but it was configuring vCenter in the xubuntu-wan which would be connected to the Super Esci system that is hosting it. 
-
-### Configuration  
-Getting right into it while you have the VMWare for the 480Share on the xubunutu-wan: 
-> cd /Media/joseph/VMware\ VCSA/  
-cd vsca-ui-installer/  
-cd lin64  
->  
-
-**VMGui Install**:   
-* Accept the Terms and keep the default deployment.  
-* Point to ESXi through either name or IP and give Username and Password (root, _Password_) _Note:_ If you error youre DNS is probably improperly set up  
-* Give it a Name and create a strong password (REMEMBER THIS)  
-* Keep it Tiny and place in DataStore2 (Dont Forget to enable Thin Disk Mode)  
-* Configure its Network:  
-> Network: 480-WAN  
-Static IP: 10.0.17.3  
-FQDN: vcenter.joseph.local  
-Subnet Mask: 24 or 255.255.255.0  
-DNS Server: 10.0.17.4  
->  
-Wait for Install Stage 1 before heading into Stage 2  
-* Synchronize Time Zones (if needed `pool.ntp.org`)  
-* Create Single Sign on Domain (SSO)  
-> Domain Name: vsphere.local  
-Username: Administrator  
-Password: ******  
-Confirm Password: ******  
- 
-_Note:_ You WILL have to relog into you vCenter to confirm 
->
+## **Overview + Reflection**
+Forwarn this is not the prettiest code, nor is it the worlds most optimized code though it does achieve what it has too. Using the same outline of code from Milestone 4, I was able to piece together a user interactive version. Though I had to go to their offical wiki to remember some things as how to allow both a lower and upper case version of N for No and how to delete/remove a VM but once that was done there rest was just showing and setting variables.  
   
-
-
----
-## **Reflection**  
-vSphere was giving me difficulties with the name server of my ESXi Server name though it was able to accept it Via it's IP Address which is not a great idea but it is a step Im willing to engage in to continue. There is also note that it is a smart idea to **NOT** Open the xubuntu-wan while in this vSphere Client as it is the one currently on screen and will more or less implode in your face. 
+##  Skeletion Code  
+### Setting Variables
+After connecting the Vcenter there is an outline I used for all the variables:  
+> Write-Host "Please Select the Host"  
+$lhost = Get-VMHost  
+$lhost.name  
+$vmhost = read-host -Prompt "Host Name/Ip Address"  
+  
+This is me telling the user to find the name from:  
+**List Host** `lhost` = Get-VMHost (This grabs the hosts)  
+**List Host** `lhost`.**Name Only** `name` (To keep the area clean from most unneeded info)  
+  
+### Creating VMS  
+`$newvm = New-VM -Name "$basevm-linked" -Vm $basevm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore -Location $folder`  
+This is the code I had from the previous milestone, most the code is just filling in those variables and the "-" is so the code and I know how to tell which ones apart.  
+But what about making a full clone that actually requires less work  
+`$newvm = New-VM -Name "$basevm-base" -Vm $basevm-linked -VMHost $vmhost -Datastore $dstore -Location $folder`  
+Instead of using the base as the Vm we used the Linked version and got rid of `-LinkedClone` as we dont want a linked version  
+  
+### Delete VMS  
+`Remove-VM -VM "$basevm-linked"`  
+_Note:_ Another reason why I added the "-" is so i didn't accidently remove my actual vms 
