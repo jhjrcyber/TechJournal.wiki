@@ -7,3 +7,6 @@
   
 ## Week 4
   * [[Fog, Image Capture and Deploy]]  
+  
+## Week 6  
+  * [[Cloner]]
