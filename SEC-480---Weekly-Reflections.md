@@ -13,4 +13,7 @@
 
 ## Week 7  
   * [[Blue Network]]
-  * [[Provisioning Blue]]
+  * [[Provisioning Blue]]  
+  
+## Week 8  
+  * [[AWS and Ansible]]
