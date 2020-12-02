@@ -16,4 +16,7 @@
   * [[Provisioning Blue]]  
   
 ## Week 8  
-  * [[AWS and Ansible]]
+  * [[AWS and Ansible]]  
+  
+## Week 9  
+  * [[Super Ubuntu]]
