@@ -77,7 +77,7 @@ Replace the Blank space with: _adm, sudo, docker_ For each respective role. All 
     `sudo curl -L "https://github.com/docker/compose/release/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose  
   2. Chmod it  
     `sudo chmod + x /usr/local/bin/docker-compose  
-  3. Test it w/ Version 
+  3. Test it w/ Version  
     ![Version](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/Super%2011/Deliverable%204.PNG)  
   
 ### SSH File Share  
@@ -91,6 +91,8 @@ Back on the Xubuntu machine we need tell it about this place:
 now we need to create a file:   
 `echo sshfs-test > super11-mount/sshfs-test` _Note:_ this is creating a file with sshfs-test in the document save to the mount and the document is also called sshfs-test  
 Now back on SuperX you should see the file in the docker directory and any edits you make and save to it should be observed if a cat on the file is done.  
+  
+![sshfs](https://github.com/jhjrcyber/TechJournal/blob/master/Sec480/Super%2011/Deliverable%205.PNG)  
   
 ### Reflection  
 This was a simple milestone but an effective one that I want to experiment more on. Setting up docker took me awhile as I failed to notice some small syntact errors and just failed to download. After that was out of the way this was simply setting up an ssh connection but with the worlds easiest fileshare I've ever created and interacted with. And while I'll miss the times ive had with my ESXi I look forward to the new adventures with Centos 20.10
