@@ -62,6 +62,8 @@ _Almost all of the commands below are done under sudo privileges_
   - FinalShare is the name of the volume I created (throughout this project it changes because of mistakes)  
   - ubuntu-vg is the name of my volume group to find yours or the one you can use type the command `vgdisplay`  
   
+![display](https://github.com/jhjrcyber/TechJournal/blob/master/Sec440/SecFinal/Vgdisplay.PNG)  
+
 ### Cleaning the Volume  
 `shred -v --iterations=1 /dev/ubuntu-vg/FinalShare`  
   
@@ -77,6 +79,8 @@ The default for cryptsetup is actually aes-xts-plain64 for the purposes of this 
 **What is LUKS**  
 Linux Unified Key Setup is a disk encryption that facilitates compatibility among distribution and provides secure management of multiple user passwords.  
   
+![luks](https://github.com/jhjrcyber/TechJournal/blob/master/Sec440/SecFinal/Format.PNG)  
+  
 ### Mapping the Way  
 `cryptosetup luksOpen /dev/ubuntu-vg/FinalShare enc_encrypted_storage`  
   
@@ -87,6 +91,25 @@ You can name enc_encrypted_storage whatever you like it's your logical volume al
 ### Create a filesystem  
 `mkfs.ext4 /dev/mapper/enc_encrpyted_storage`  
   
+![](https://github.com/jhjrcyber/TechJournal/blob/master/Sec440/SecFinal/make%20file%20share.PNG)  
+
 **Editting Files**  
 `vi/nano /etc/crypttab`  
-add `enc_encrypted_storage /dev/ubuntu-vg
+add `enc_encrypted_storage /dev/ubuntu-vg/EncryptedStorage none noauto`   
+SAVE  
+  
+This line permanently enables the EncryptedStorage volume assignment to the enc_encrypted_storage  
+  
+![tab](https://github.com/jhjrcyber/TechJournal/blob/master/Sec440/SecFinal/crypttab.PNG)  
+  
+`vi/nano /etc/fstab`
+add `/dev/mapper/enc_encrypted_stoarge /encrypted_storage ext4 noauto,defaults 1 2`  
+  
+![faster than light](https://github.com/jhjrcyber/TechJournal/blob/master/Sec440/SecFinal/redirect.PNG)  
+  
+### Mount it  
+mount /encrypted_storage  
+  
+If that doesn't work make a directory and mount it there  
+  
+![mount](https://github.com/jhjrcyber/TechJournal/blob/master/Sec440/SecFinal/mount.PNG)
