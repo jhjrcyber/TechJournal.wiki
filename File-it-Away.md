@@ -51,3 +51,42 @@ In this Mindmup I have my alias name of Final_Storage protected by this Crypto S
 **Part 3:**  
   
 ## Documentation:  
+  
+_Disclaimer:_  
+_Almost all of the commands below are done under sudo privileges_  
+ 
+### Creating Volume  
+`lvcreate -L249G -n FinalShare ubuntu-vg`  
+**Notes:**  
+  - -L is how large you want this to be  
+  - FinalShare is the name of the volume I created (throughout this project it changes because of mistakes)  
+  - ubuntu-vg is the name of my volume group to find yours or the one you can use type the command `vgdisplay`  
+  
+### Cleaning the Volume  
+`shred -v --iterations=1 /dev/ubuntu-vg/FinalShare`  
+  
+If you have never used the shred command before it is used to securly delete data permenatly. However, it does have a slow process time so using the 246 Gigabyte example it took my system 15 minutes give or take. You can use the -v flag for verbose to see the progress  
+![shredder](https://github.com/jhjrcyber/TechJournal/blob/master/Sec440/SecFinal/Shredding.PNG)  
+  
+### Encryption with LUKS  
+`cryptsetup luksFormat /dev/ubuntu-vg/FinalShare`  
+If you are using a previous version of cryptsetup it is equivalent to using:  
+`cryptsetup --type luks2 --cipher aes-xts-plain64 --hash sha256 --iter-time 2000 --key-size 256 --pbkdf argon2i --sector-size 512 --use-urandom --verify-passphrase luksFormat /dev/ubuntu-vg/FinalShare`  
+The default for cryptsetup is actually aes-xts-plain64 for the purposes of this project is a success.  
+  
+**What is LUKS**  
+Linux Unified Key Setup is a disk encryption that facilitates compatibility among distribution and provides secure management of multiple user passwords.  
+  
+### Mapping the Way  
+`cryptosetup luksOpen /dev/ubuntu-vg/FinalShare enc_encrypted_storage`  
+  
+This is openning the volume to a device using deivce mapper, and we can now use regular block device set up.   
+**Note**  
+You can name enc_encrypted_storage whatever you like it's your logical volume alias 
+  
+### Create a filesystem  
+`mkfs.ext4 /dev/mapper/enc_encrpyted_storage`  
+  
+**Editting Files**  
+`vi/nano /etc/crypttab`  
+add `enc_encrypted_storage /dev/ubuntu-vg
