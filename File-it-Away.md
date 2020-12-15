@@ -1,4 +1,4 @@
-## Presentation:  
+## [Presentation](https://www.youtube.com/watch?v=mmp804CEg8c&list=PL2CD91JF101MbMZm5aeARy8Ymhz8noo_s&index=1&ab_channel=JosephHennigarJr)  
   
 ### Discuss your original proposal and how it evolved to its present state.**  
 My original proposal was:  
@@ -41,15 +41,21 @@ In this Mindmup I have my alias name of Final_Storage protected by this Crypto S
 ## Demostration:  
   
 ### Video:  
-**Part 1:**  
-**Part 2:**  
-**Part 3:**  
+[**Full Playlist**](https://youtube.com/playlist?list=PL2CD91JF101MbMZm5aeARy8Ymhz8noo_s)  
+[**Part 1** ](https://www.youtube.com/watch?v=JUcgrocGjtE&list=PL2CD91JF101MbMZm5aeARy8Ymhz8noo_s&index=2&ab_channel=JosephHennigarJr)    
+[**Part 2**](https://www.youtube.com/watch?v=iqDZpnq4LLI&list=PL2CD91JF101MbMZm5aeARy8Ymhz8noo_s&index=3&ab_channel=JosephHennigarJr)    
+[**Part 3**](https://www.youtube.com/watch?v=dvRDG_Hilgs&list=PL2CD91JF101MbMZm5aeARy8Ymhz8noo_s&index=4&ab_channel=JosephHennigarJr)    
   
 ### Deliverable Images:  
 **Part 1:**  
-**Part 2:**  
-**Part 3:**  
+![Case 1](https://github.com/jhjrcyber/TechJournal/blob/master/Sec440/SecFinal/mount.PNG)  
   
+**Part 2:**  
+![Case 2](https://github.com/jhjrcyber/TechJournal/blob/master/Sec440/SecFinal/closed.PNG)  
+  
+**Part 3:**  
+![Case 3](https://github.com/jhjrcyber/TechJournal/blob/master/Sec440/SecFinal/andopen.PNG)  
+    
 ## Documentation:  
   
 _Disclaimer:_  
